@@ -1,0 +1,58 @@
+{
+  "Workers": [
+    {
+      "CVs": [],
+      "Notifications": [],
+      "Id": "bfdf16d1-b4ef-41de-8d6d-679b1ab22156",
+      "Username": "worker1",
+      "Password": "123",
+      "Name": "Ali",
+      "Surname": "Aliyev",
+      "City": "Baku",
+      "Phone": "0501112233",
+      "Age": 25,
+      "UserType": "Worker"
+    },
+    {
+      "CVs": [
+        {
+          "Id": "de2b972a-85a8-4888-86e0-40ca0c9c619d",
+          "Specialization": "k",
+          "School": "a",
+          "UniversityScore": 1,
+          "Skills": [],
+          "Companies": [],
+          "Languages": [],
+          "HasHonorsDiploma": false,
+          "GitLink": "1",
+          "LinkedInLink": "2"
+        }
+      ],
+      "Notifications": [],
+      "Id": "1d5b1339-2960-4e5e-bae7-94c3088887cd",
+      "Username": "ali",
+      "Password": "12",
+      "Name": "ali",
+      "Surname": "mamed",
+      "City": "baku",
+      "Phone": "12",
+      "Age": 19,
+      "UserType": "Worker"
+    }
+  ],
+  "Employers": [
+    {
+      "Vacancies": [],
+      "Notifications": [],
+      "Id": "e21fa5c8-1ef5-46c9-988c-4124f61a4c30",
+      "Username": "employer1",
+      "Password": "123",
+      "Name": "Vali",
+      "Surname": "Valiyev",
+      "City": "Baku",
+      "Phone": "0504445566",
+      "Age": 40,
+      "UserType": "Employer"
+    }
+  ]
+}
